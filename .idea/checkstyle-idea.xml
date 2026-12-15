@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CheckStyle-IDEA" serialisationVersion="2">
+    <checkstyleVersion>10.24.0</checkstyleVersion>
+    <scanScope>JavaOnly</scanScope>
+    <copyLibs>true</copyLibs>
+    <option name="thirdPartyClasspath" />
+    <option name="activeLocationIds">
+      <option value="dfa6ba08-c4ce-49da-abc1-948757f59a2e" />
+    </option>
+    <option name="locations">
+      <list>
+        <ConfigurationLocation id="bundled-sun-checks" type="BUNDLED" scope="All" description="Sun Checks">bundled-sun-checks</ConfigurationLocation>
+        <ConfigurationLocation id="bundled-google-checks" type="BUNDLED" scope="All" description="Google Checks">bundled-google-checks</ConfigurationLocation>
+        <ConfigurationLocation id="dfa6ba08-c4ce-49da-abc1-948757f59a2e" type="LOCAL_FILE" scope="All" description="305 line">C:\Users\tacky\OneDrive\Desktop\programming class\Dakotj3Assignment4\hw4-project\hw4-project\support_files\tcss305_checkstyle_nextline.xml</ConfigurationLocation>
+      </list>
+    </option>
+  </component>
+</project>

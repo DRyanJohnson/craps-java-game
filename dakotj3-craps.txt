@@ -1,0 +1,39 @@
+Assignment name: Game of Craps
+TCSS 305 C: Programming Practicum
+
+Name: Dakota Johnson
+UWNetID: Dakotj3
+
+Assignment Overview:
+The main goal of the Game of Craps assignment is to build an interactive dice
+game in Java Swing using the Model View Controller. Instead
+of putting the game logic inside the GUI classes, the project splits everything
+into separate packages model (CrapsModel, GameState, RoundOutcome), view
+(CrapsView, DiceTablePanel, SoundPlayer), and controller (CrapsMain). CrapsModel
+handles the actual game state, bank and bet validation, the first roll of a
+round (7 or 11 wins, 2, 3, or 12 loses, and anything else sets the point), and
+point phase rolls. Whenever something changes, it fires updates to the view
+using PropertyChangeSupport. On the GUI side, the view draws the two dice on a
+table panel, handles menu shortcuts and betting chips, and plays .wav sound
+effects when rolling, winning, or losing.
+
+Technical Impression:
+To finish this project, I started by setting up CrapsModel with enums for the
+game state and round outcomes so the GUI could react cleanly through
+PropertyChangeListener. From there, I put together CrapsView using nested
+BorderLayout, BoxLayout, and GridLayout panels, wired up the menu bar shortcuts
+and pop up dialogs, and went with a straightforward Roll Dice button for
+rolling. For extra credit, I wrote DiceTablePanel to draw the dice
+using Graphics2D instead of static images, and built SoundPlayer with Java's
+Clip class to play roll, win, and lose sounds. Getting the MVC separation right,
+tracking down a bug where my audio files needed to be 16-bit PCM .wav format to
+load properly, and writing 9 JUnit 5 tests in CrapsModelTest to cover all the
+rules and betting limits took around 26 hours.
+
+Unresolved problems in my submission:
+None that I am aware of. All 9 JUnit 5 tests pass and the GUI and sound
+effects work properly.
+
+Citations and Collaborations:
+I researched Stack Overflow examples, official Java Swing/Sound documentation examples, and
+Google whenever I ran into questions or issues with my code.
