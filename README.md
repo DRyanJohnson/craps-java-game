@@ -1,12 +1,12 @@
 # Game of Craps
 
-A desktop Craps dice game built in Java with Swing and JUnit 5.
+A desktop Craps die game built in Java with Swing and JUnit 5.
 
 ## Features
-- Full Craps rules (come-out roll, point tracking, and win/loss states)
+- Full Craps rules (roll, point tracking, and win/loss states)
 - Bankroll management and quick bet buttons (+$1 to +$500)
-- Custom dice graphics drawn with Java `Graphics2D`
-- Sound effects for rolling dice, winning, and losing (can be toggled on/off)
+- Custom die graphics drawn with Java `Graphics2D`
+- Sound effects for rolling die, winning, and losing (can be toggled on/off)
 - Unit tests for the game logic using JUnit 5
 
 ## How to Run
